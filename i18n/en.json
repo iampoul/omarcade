@@ -1,0 +1,39 @@
+{
+  "game.title": "OMASTACK",
+  "game.tagline": "A small stacking break",
+  "game.pr": "PR %1",
+  "game.height": "HEIGHT",
+  "game.streak": {
+    "one": "%1 perfect",
+    "other": "%1 perfect streak"
+  },
+  "game.bestStreak": {
+    "one": "Best streak: %1 perfect",
+    "other": "Best streak: %1 perfect"
+  },
+  "game.readyTitle": "Stack a quiet tower.",
+  "game.readyBody": "Time each drop. Keep what overlaps.",
+  "game.startHint": "SPACE OR CLICK TO START",
+  "game.gameOver": "Tower complete",
+  "game.newHeightPr": "New height PR",
+  "game.newStreakPr": "New perfect-streak PR",
+  "game.newBothPr": "Two new personal records",
+  "game.playAgain": "SPACE OR CLICK TO STACK AGAIN",
+  "game.records": "Records",
+  "game.noRuns": "Finish a run to set your first PR.",
+  "game.heightPr": "Height PR",
+  "game.streakPr": "Perfect-streak PR",
+  "game.emptyPr": "—",
+  "game.topRuns": "TOP 10 RUNS",
+  "game.rankHeight": {
+    "one": "%1 slab",
+    "other": "%1 slabs"
+  },
+  "game.rankStreak": {
+    "one": "%1 perfect",
+    "other": "%1 perfect"
+  },
+  "game.controls": "SPACE  DROP     R  RECORDS     ESC  CLOSE",
+  "game.recordsControls": "R  BACK     ESC  CLOSE",
+  "game.storageError": "Records are unavailable; the existing score file was not changed."
+}

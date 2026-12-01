@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.iampoul.omastack",
+  "name": "Omastack",
+  "version": "1.0.0",
+  "author": "iampoul",
+  "license": "MIT",
+  "description": "A calm one-button stacking game with local personal records.",
+  "kinds": ["overlay", "bar-widget"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "StackGame.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Omastack",
+    "description": "Take a tiny stacking break",
+    "category": "Games",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {},
+    "schema": []
+  }
+}
