@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.iampoul.omarcade",
   "name": "Omarcade",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "iampoul",
   "license": "MIT",
   "description": "A calm collection of tiny games with local personal records.",

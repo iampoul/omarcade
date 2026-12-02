@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 BarWidget {
@@ -47,7 +48,7 @@ BarWidget {
         anchors.horizontalCenter: parent.horizontalCenter
         y: 1
         radius: Math.min(1, Style.cornerRadius)
-        color: Color.accent
+        color: Commons.Color.accent
       }
       Rectangle {
         width: 16
@@ -55,7 +56,7 @@ BarWidget {
         anchors.horizontalCenter: parent.horizontalCenter
         y: 7
         radius: Math.min(1, Style.cornerRadius)
-        color: root.bar ? root.bar.foreground : Color.foreground
+        color: root.bar ? root.bar.foreground : Commons.Color.foreground
         opacity: 0.8
       }
       Rectangle {
@@ -64,7 +65,7 @@ BarWidget {
         anchors.horizontalCenter: parent.horizontalCenter
         y: 13
         radius: Math.min(1, Style.cornerRadius)
-        color: root.bar ? root.bar.foreground : Color.foreground
+        color: root.bar ? root.bar.foreground : Commons.Color.foreground
         opacity: 0.45
       }
     }
