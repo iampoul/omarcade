@@ -1,10 +1,12 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
+const path = require('node:path')
 const vm = require('node:vm')
 
 const context = vm.createContext({ console })
-vm.runInContext(fs.readFileSync(new URL('../Model.js', `file://${__filename}`).pathname, 'utf8'), context)
+for (const file of ['core/ScoreModel.js', 'games/stack/Model.js'])
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context)
 const M = context
 
 function runningGame() {
@@ -175,10 +177,16 @@ test('scoreboard round trip normalizes timestamps and ordering', () => {
   assert.deepEqual(decoded, board)
 })
 
-test('malformed or impossible scoreboards are rejected', () => {
+test('malformed scoreboards are rejected', () => {
   assert.throws(() => M.decodeScores('{broken'))
   assert.throws(() => M.decodeScores('{"version":2,"heightPr":0,"streakPr":0,"runs":[]}'))
   assert.throws(() => M.decodeScores('{"version":1,"heightPr":-1,"streakPr":0,"runs":[]}'))
-  assert.throws(() => M.decodeScores('{"version":1,"heightPr":2,"streakPr":3,"runs":[]}'))
-  assert.throws(() => M.decodeScores('{"version":1,"heightPr":1,"streakPr":0,"runs":[{"height":1,"bestStreak":2,"playedAt":"2026-12-01"}]}'))
+  assert.throws(() => M.decodeScores('{"version":1,"heightPr":1,"streakPr":0,"runs":[{"height":1,"bestStreak":1,"playedAt":"not-a-date"}]}'))
+})
+
+test('secondary records may exceed the primary score for other games', () => {
+  const result = M.recordRun(M.emptyScores(), 3, 7, '2026-12-01T12:00:00.000Z')
+  assert.equal(result.board.heightPr, 3)
+  assert.equal(result.board.streakPr, 7)
+  assert.equal(M.decodeScores(JSON.stringify(result.board)).runs[0].bestStreak, 7)
 })

@@ -1,24 +1,28 @@
 {
   "schemaVersion": 1,
-  "id": "io.github.iampoul.omastack",
-  "name": "Omastack",
-  "version": "1.0.0",
+  "id": "io.github.iampoul.omarcade",
+  "name": "Omarcade",
+  "version": "2.0.0",
   "author": "iampoul",
   "license": "MIT",
-  "description": "A calm one-button stacking game with local personal records.",
-  "kinds": ["overlay", "bar-widget"],
+  "description": "A calm collection of tiny games with local personal records.",
+  "kinds": [
+    "overlay",
+    "bar-widget"
+  ],
   "keepLoaded": true,
   "entryPoints": {
-    "overlay": "StackGame.qml",
+    "overlay": "GameHost.qml",
     "barWidget": "BarWidget.qml"
   },
   "barWidget": {
-    "displayName": "Omastack",
-    "description": "Take a tiny stacking break",
+    "displayName": "Omarcade",
+    "description": "Take a tiny game break",
     "category": "Games",
     "allowMultiple": false,
     "defaultSection": "right",
     "defaults": {},
     "schema": []
-  }
+  },
+  "homepage": "https://github.com/iampoul/omarcade"
 }

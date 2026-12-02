@@ -5,9 +5,8 @@ Canvas {
   id: canvas
 
   property var game: null
-  property color accent: "#ffd60a"
-  property color foreground: "#a6adc8"
-  property color surface: "#1a1b26"
+  property color accent
+  property color foreground
   property bool decorativeMotion: true
   property real cameraY: 0
   property var fragments: []

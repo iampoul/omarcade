@@ -1,6 +1,4 @@
 {
-  "game.title": "OMASTACK",
-  "game.tagline": "A small stacking break",
   "game.pr": "PR %1",
   "game.height": "HEIGHT",
   "game.streak": {
@@ -33,7 +31,75 @@
     "one": "%1 perfect",
     "other": "%1 perfect"
   },
-  "game.controls": "SPACE  DROP     R  RECORDS     ESC  CLOSE",
-  "game.recordsControls": "R  BACK     ESC  CLOSE",
-  "game.storageError": "Records are unavailable; the existing score file was not changed."
+  "game.controls": "SPACE  DROP     R  RECORDS     ESC  MENU",
+  "game.recordsControls": "R  BACK     ESC  BACK",
+  "game.storageError": "Records are unavailable; the existing score file was not changed.",
+  "menu.title": "CHOOSE A BREAK",
+  "menu.subtitle": "Tiny games. Nothing else.",
+  "menu.stack": "STACK",
+  "menu.stackBody": "One button. Keep what overlaps.",
+  "menu.snake": "SNAKE",
+  "menu.snakeBody": "Eat fruit. Grow long. Avoid yourself.",
+  "menu.pulse": "PULSE",
+  "menu.pulseBody": "Stop the ring inside the band.",
+  "menu.play": "ENTER TO PLAY",
+  "menu.controls": "ARROWS  CHOOSE     ENTER  PLAY     ESC  CLOSE",
+  "snake.title": "SNAKE",
+  "snake.length": "LENGTH %1",
+  "snake.readyTitle": "Grow a quiet line.",
+  "snake.readyBody": "Eat fruit. Avoid walls and yourself.",
+  "snake.startHint": "ARROWS, WASD, OR CLICK TO START",
+  "snake.gameOver": "Run complete",
+  "snake.newScorePr": "New fruit PR",
+  "snake.newLengthPr": "New longest-snake PR",
+  "snake.bestLength": "Longest snake: %1",
+  "snake.playAgain": "SPACE OR CLICK TO SLITHER AGAIN",
+  "snake.controls": "ARROWS/WASD  MOVE     R  RECORDS     ESC  MENU",
+  "snake.scorePr": "Fruit PR",
+  "snake.lengthPr": "Longest snake",
+  "snake.rankScore": {
+    "one": "%1 fruit",
+    "other": "%1 fruit"
+  },
+  "snake.rankLength": {
+    "one": "%1 segment",
+    "other": "%1 segments"
+  },
+  "pulse.title": "PULSE",
+  "pulse.target": "REACH THE BAND",
+  "pulse.streak": {
+    "one": "%1 PERFECT",
+    "other": "%1 PERFECT"
+  },
+  "pulse.readyTitle": "The ring is waiting.",
+  "pulse.readyBody": "Stop the ring when it enters the band. Tight stops build a streak.",
+  "pulse.startHint": "SPACE TO STOP THE RING",
+  "pulse.gameOver": "Run complete",
+  "pulse.newScorePr": "New pulse PR",
+  "pulse.newStreakPr": "New perfect-streak PR",
+  "pulse.bestStreak": {
+    "one": "Best perfect streak: %1",
+    "other": "Best perfect streak: %1"
+  },
+  "pulse.playAgain": "SPACE OR CLICK TO PULSE AGAIN",
+  "pulse.controls": "SPACE  STOP THE RING     R  RECORDS     ESC  MENU",
+  "pulse.scorePr": "Pulse PR",
+  "pulse.streakPr": "Perfect streak",
+  "pulse.rankScore": {
+    "one": "%1 pulse",
+    "other": "%1 pulses"
+  },
+  "pulse.rankStreak": {
+    "one": "%1 perfect",
+    "other": "%1 perfect"
+  },
+  "template.title": "YOUR GAME",
+  "template.secondary": "SECONDARY %1",
+  "template.readyTitle": "A tiny game starts here.",
+  "template.readyBody": "Replace the template rules and canvas.",
+  "template.gameOver": "Run complete",
+  "template.result": "Your result is ready.",
+  "template.hint": "SPACE OR CLICK",
+  "template.controls": "SPACE  PLAY     R  RECORDS     ESC  MENU",
+  "game.recordsBack": "R  ←"
 }
